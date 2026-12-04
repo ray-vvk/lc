@@ -95,8 +95,20 @@ const tagData = await getCollection("tagData");
 <OrdinaryPageStyles />
 
 <style>
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("https://cdn.labmanager.com/assets/image/55299/biological-lab-l.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    opacity: 0.3;
+    z-index: -2;
+  }
   .hero {
     background-color: var(--cyan);
+
     padding: 4rem;
     padding-top: 3rem;
     padding-bottom: 5rem;
@@ -144,6 +156,8 @@ const tagData = await getCollection("tagData");
     }
   }
   #section-primary {
+    position: relative;
+    z-index: 2;
     .part {
       padding-bottom: 4rem;
     }
