@@ -99,15 +99,15 @@ const tagData = await getCollection("tagData");
     content: "";
     position: absolute;
     inset: 0;
-    background-image: url("https://cdn.labmanager.com/assets/image/55299/biological-lab-l.jpg");
+    background-image: url("/DSC_3372 0.8 opacity.png");
     background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
+    background-position: 50% 100%;
+    background-size: auto 130%;
     opacity: 0.2;
     z-index: -2;
   }
   .hero {
-    background-color: var(--cyan);
+    /* background-color: var(--darker-cyan); */
 
     padding: 4rem;
     padding-top: 3rem;
@@ -179,6 +179,10 @@ const tagData = await getCollection("tagData");
       padding: 2rem;
       padding-bottom: 3rem;
       clip-path: ellipse(1000px 46vw at 50% 20%);
+    }
+    .hero::before {
+      background-position: 50% 110%;
+      background-size: auto 130%;
     }
     section {
       min-height: 20rem;
