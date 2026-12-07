@@ -84,7 +84,7 @@ const tagData = await getCollection("tagData");
         <RandomCta />
       </div>
     </section>
-    <section class="beneath">
+    <section class="beneath" id="recent-articles-section">
       <div class="wrap">
         <RecentArticles maxArticles={10} />
       </div>
@@ -99,11 +99,11 @@ const tagData = await getCollection("tagData");
     content: "";
     position: absolute;
     inset: 0;
-    background-image: url("/DSC_3372 0.8 opacity.png");
+    background-image: url("/lab1.jpg");
     background-repeat: no-repeat;
     background-position: 50% 100%;
     background-size: auto 130%;
-    opacity: 0.2;
+    opacity: 0.4;
     z-index: -2;
   }
   .hero {
@@ -161,6 +161,21 @@ const tagData = await getCollection("tagData");
     .part {
       padding-bottom: 4rem;
     }
+  }
+  #recent-articles-section {
+    position: relative;
+    z-index: 0;
+  }
+  #recent-articles-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("/lab2.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    opacity: 0.1;
+    z-index: -2;
   }
 
   .capitalize {
