@@ -70,7 +70,7 @@ const realUrl = `https://kc.virovek.com/articles/${articleId}`;
 
 <GlobalLayout>
   {
-    articleTags.includes("reviews") ? (
+    articleTags.includes("reviews") || articleTags.includes("miscellaneous") ? (
       <ReviewHeader
         title={articleTitle}
         subtitle={articleSubtitle}
